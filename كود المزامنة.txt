@@ -1,1 +1,1 @@
-Sync `baitaltawil` with GitHub in both directions. Preserve local changes, commit and push them if needed, pull remote updates, and update the parent repository pointer. Don’t ask me for confirmation at each step.
+Sync baitaltawil with GitHub in both directions. Preserve local changes, commit and push them if needed, pull remote updates, and update the parent repository pointer. Proceed with all routine steps without asking me. Ask for confirmation only if there’s a significant risk of data loss, a conflict you can’t safely resolve, or suspected sensitive data.
